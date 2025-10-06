@@ -1,0 +1,4 @@
+# config/database.yml
+development:
+  adapter: sqlite3
+  database: db/try_db.sqlite3
